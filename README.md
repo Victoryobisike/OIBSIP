@@ -1,7 +1,7 @@
 # Retail Sales Exploratory Data Analysis (EDA)
 
 ## Overview
-Exploratory Data Analysis (EDA) of a 100,000-row retail sales dataset performed in Python using a Jupyter/Colab notebook (`pandas`, `matplotlib`, and `seaborn`).
+Exploratory Data Analysis (EDA) of a 100,000-row retail sales dataset performed in Python using a Colab notebook (`pandas`, `matplotlib`, and `seaborn`).
 
 ## Key Steps Completed
 - Inspected dataset shape, column data types, and missing values.
