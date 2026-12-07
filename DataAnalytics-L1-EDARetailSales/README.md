@@ -11,7 +11,7 @@ Exploratory Data Analysis (EDA) of a 100,000-row retail sales dataset performed 
 - Examined revenue by product category and top 10 sales representatives.
 - Built a correlation heatmap and a top 10 sales regions chart, followed by observations and actionable business recommendations.
 
-![Customer Distribution Image](<Customer_Distribution_basedon_Age group and Gender.png>)
+![Customer Distribution Image](customer_distribution.png)
 
 ## Key Takeaways & Recommendations
 - **Top Categories & Regions:** Focus stock and regional campaigns on **Movies** and **South Micheal**.
